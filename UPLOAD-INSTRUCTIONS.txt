@@ -1,13 +1,12 @@
-KING PIZZA MAKERS — GITHUB DIRECT UPLOAD
+KING PIZZA MAKERS - GITHUB PAGES READY (90 files)
 
-1. Extract this ZIP first.
-2. In GitHub kpm repository, upload all files (9 total) to the ROOT (not inside a folder). Existing index.html should be replaced.
-3. Commit changes. GitHub Pages must use main / (root).
-4. In Settings > Pages, verify Custom Domain is kpm.akaoratechnologies.in and Enforce HTTPS is enabled.
-5. Verify https://kpm.akaoratechnologies.in/social-preview.jpg opens directly.
-6. Share https://kpm.akaoratechnologies.in/ to WhatsApp. Previously cached previews may persist.
-7. Add the site to Google Search Console, submit sitemap.xml and request homepage indexing.
-8. Verify or claim the King Pizza Makers Google Business Profile with accurate address, hours and phone.
+1. Extract the ZIP. Do not upload the ZIP itself.
+2. Open your existing GitHub repository, select Add file > Upload files.
+3. Drag the extracted root files and assets folder into the upload area. Commit to main. Keep folders intact. The hidden .github folder contains the existing optional Actions workflow; retain it if using Actions.
+4. If GitHub Pages uses branch deployment, keep Settings > Pages > Deploy from a branch > main / (root). If it uses GitHub Actions, keep the existing Pages workflow.
+5. Keep the existing custom domain (www.kingpizzamakers.in) and Enforce HTTPS enabled.
+6. Open the deployed website and hard refresh. Confirm menu, cart, location, and WhatsApp ordering on a real phone.
 
-GitHub Pages serves static frontend only; PHP admin/backend is NOT supported.
-SEO/rankings/AI answer positions cannot be guaranteed.
+20 small WebP images are embedded losslessly in index.html to fit the GitHub web upload limit. No menu item, original image content, CSS, delivery logic or ordering code was removed. Older unused image files in your repository can remain; the new HTML no longer references those 20 separate files.
+
+No npm installation or backend is needed. Delivery is based on a 10 km straight-line radius; staff should confirm the address.
